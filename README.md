@@ -104,3 +104,6 @@ Press the **Speecil Tweaks** button in the main menu to open the fully interacti
 * Forked from [Speecil](https://github.com/speecil/SpeecilTweaks-PC) 
 * Features inspired from other mods
 * DM `zjavierf` on discord for feature requests, bugs or questions!
+
+## AI Usage Disclaimer
+*Made with AI assistance; manually reviewed and tested on Beat Saber 1.40.8.*
